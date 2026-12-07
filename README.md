@@ -14,6 +14,7 @@ A specialized AI coding assistant that runs **entirely locally** using [Ollama](
 ├── app/
 │   └── main.py          # Custom Gradio interface connected to Ollama
 ├── screenshots/
+│   ├── ollama_pull.png  # Screenshot of pulling qwen2.5-coder:1.5b via Ollama
 │   └── gradio_app.png   # Screenshot of the working application
 ├── requirements.txt     # Python dependencies
 └── README.md
@@ -58,6 +59,12 @@ $env:GRADIO_SERVER_PORT = "7860"
 python app/main.py
 ```
 
-## Screenshot
+## Screenshots
+
+### Pulling the Model with Ollama
+
+![Pulling qwen2.5-coder:1.5b via Ollama](screenshots/ollama_pull.png)
+
+### Working Gradio Local AI Assistant
 
 ![Working Gradio Local AI Assistant](screenshots/gradio_app.png)
