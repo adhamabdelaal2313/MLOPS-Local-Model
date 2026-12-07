@@ -67,4 +67,4 @@ python app/main.py
 
 ### Working Gradio Local AI Assistant
 
-![Working Gradio Local AI Assistant](screenshots/)
+![Working Gradio Local AI Assistant](screenshots/gradio_app.png)
